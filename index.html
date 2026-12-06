@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#183732">
+  <meta name="description" content="Vergelijk twee schilderoffertes op voorbereiding, houtrotherstel, het verfsysteem en de totaalprijs. Print je vergelijking of neem de vragen mee naar je schilder.">
+  <title>Schilderoffertes vergelijken | SkilledContractors</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231c3d37'/%3E%3Cpath d='M43 20H27a6 6 0 1 0 0 12h10a6 6 0 0 1 0 12H21' fill='none' stroke='%23e3f2a6' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+  <script src="vergelijker.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#vergelijker">Direct vergelijken</a>
+  <header class="site-header">
+    <div class="frame bar">
+      <span class="brand"><span class="mark" aria-hidden="true">S</span> SkilledContractors</span>
+      <a href="https://skilledcontractors.nl/nl/services/schilder">Bekijk schildersdienst <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <main class="frame" id="vergelijker">
+    <section class="intro">
+      <h1>Vergelijk twee<br>schilderoffertes.</h1>
+      <p>Leg de prijs en het verfsysteem naast elkaar. Zo zie je of beide schilders hetzelfde werk aanbieden en wat je nog moet laten bevestigen.</p>
+    </section>
+    <div class="workspace">
+      <form class="sheet" id="offer-form" autocomplete="off">
+        <h2>De twee offertes</h2>
+        <p class="hint">Gebruik bij beide offertes de totaalprijs inclusief btw.</p>
+        <div class="costs">
+          <label for="price-a">Totaal offerte A <span class="money"><span aria-hidden="true">€</span><input id="price-a" name="price-a" inputmode="decimal" placeholder="12.500,00" maxlength="24" aria-describedby="price-help"></span></label>
+          <label for="price-b">Totaal offerte B <span class="money"><span aria-hidden="true">€</span><input id="price-b" name="price-b" inputmode="decimal" placeholder="13.250,00" maxlength="24" aria-describedby="price-help"></span></label>
+        </div>
+        <p id="price-help" class="price-help">Laat het bedrag leeg als het totaal inclusief btw ontbreekt.</p>
+        <table>
+          <caption class="sr-only">Werkzaamheden per offerte</caption>
+          <colgroup><col class="item-col"><col><col></colgroup>
+          <thead><tr><th scope="col">Werkzaamheden</th><th scope="col">Offerte A</th><th scope="col">Offerte B</th></tr></thead>
+          <tbody id="offer-items"></tbody>
+        </table>
+        <noscript><p>Schakel JavaScript in om de offertes naast elkaar te leggen.</p></noscript>
+        <div class="sheet-actions"><button type="button" class="quiet" id="reset">Wis vergelijking</button></div>
+      </form>
+      <section class="result" aria-labelledby="result-title">
+        <h2 id="result-title">Jouw vergelijking</h2>
+        <p class="result-price" id="price-result" aria-live="polite">Vul beide totaalprijzen in.</p>
+        <p class="result-note">Een prijsverschil zegt pas iets als duidelijk is welke oppervlakken en afwerking beide schilders aanbieden.</p>
+        <div class="result-details">
+          <h3>Vragen voor je schilder</h3>
+          <p id="review-intro" aria-live="polite">Kies per post wat er in beide offertes staat.</p>
+          <ul id="review-list" hidden></ul>
+        </div>
+        <button type="button" class="print" id="print">Vergelijking afdrukken</button>
+        <a class="service" href="https://skilledcontractors.nl/nl/services/schilder">Vind een schilder voor je klus <span aria-hidden="true">↗</span></a>
+      </section>
+    </div>
+    <p class="local-note">Je invoer wordt alleen in deze browser opgeslagen.</p>
+  </main>
+  <footer class="frame site-footer">Een hulpmiddel van SkilledContractors</footer>
+</body>
+</html>
